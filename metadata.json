@@ -1,0 +1,6 @@
+{
+  "name": "Varsity Club — Midnight Varsity",
+  "description": "Storefront resmi Varsity Club untuk Jaket Midnight Varsity berbahan Fleece Cotton 330gsm & Lengan Faux Leather. Tebal, unisex, anti-angin dengan harga promo Rp179.000.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
